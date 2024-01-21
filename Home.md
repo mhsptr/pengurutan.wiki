@@ -5,20 +5,49 @@ def bubble_sort(data):
             if data[j] > data[j + 1]:
                 data[j], data[j + 1] = data[j + 1], data[j]
 
+"""
+Fungsi ini adalah algoritma pengurutan menggunakan metode bubble sort. 
+Bubble sort bekerja dengan membandingkan setiap pasangan elemen secara berurutan 
+dan menukar mereka jika mereka berada dalam urutan yang salah. Ini diulang sampai 
+tidak ada lagi pertukaran yang diperlukan, yang menunjukkan bahwa data sudah terurut.
+"""
+
 def write_file(filename, data):
     with open(filename, 'w') as f:
         for item in data:
             f.write("%s\n" % item)
 
+"""
+Fungsi ini adalah untuk menulis data ke dalam sebuah file dengan nama tertentu. 
+Fungsi write_file membuka file dengan mode menulis ('w'), lalu menuliskan setiap item 
+dalam data ke dalam file tersebut, masing-masing dipisahkan dengan baris baru. 
+Setelah selesai, file akan ditutup secara otomatis.
+"""
+
+
 def read_file(filename):
     with open(filename, 'r') as f:
         return [int(line.strip()) for line in f.readlines()]
+
+"""
+Fungsi ini adalah untuk membaca data dari sebuah file dengan nama tertentu. 
+Fungsi read_file membuka file dengan mode membaca ('r'), lalu membaca setiap baris 
+dari file tersebut dan mengubahnya menjadi bilangan bulat (integer). Kemudian, 
+hasilnya dikembalikan dalam bentuk daftar (list) bilangan bulat.
+"""
 
 def tampil_menu():
     print("Menu:")
     print("1. Input Angka")
     print("2. Tampil Hasil Pengurutan")
     print("3. Selesai")
+
+"""
+Fungsi ini adalah untuk menampilkan menu ke layar. Fungsi tampil_menu mencetak 
+pilihan-pilihan menu ke layar, seperti "Input Angka", "Tampil Hasil Pengurutan", 
+dan "Selesai", sehingga pengguna dapat memilih opsi yang diinginkan.
+"""
+
 
 while True:
     tampil_menu()
